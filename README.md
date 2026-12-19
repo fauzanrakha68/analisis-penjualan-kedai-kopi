@@ -5,6 +5,7 @@ Studi kasus: menemukan pola penjualan dan kebutuhan bahan di 3 cabang.
 ![Dashboard](dashboard.png)
 
 **Tools:** PostgreSQL (SQL), Power BI (DAX)
+
 **Data:** [Coffee Shop Sales, Maven Analytics](https://mavenanalytics.io/data-playground), 149.116 transaksi (data fiktif)
 
 ## Proses
